@@ -112,12 +112,9 @@ This table contains users enrolled into the Facial Recognition System. Each user
 
 * * *
 
-<footer>[Manage](./Manage.html)  
-[Monitor](./Monitor.html)  
-[Enrol](./Enrol.html)  
-[Security](./Security.html)  
-[PostgreSQL](https://www.postgresql.org/docs/)  
-[pgAdmin 4](https://www.pgadmin.org/docs/pgadmin4/development/index.html)
+<footer>
+
+[Manage](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Manage) | [Monitor](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Monitor) | [Enrol](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Enrol) | [Security](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Security) | [Face Images](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Face-Images) | [Postgre](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Postgre)
 
 By Milan Lacmanovic - University of Reading
 
