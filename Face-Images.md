@@ -1,15 +1,15 @@
 # Face Images
 
-This document explains the basic usage of the Face Images Folder of the Facial Recognition System. Each user has their own folder named the User's ID number. Images are usually numbered and in PNG format.(though face recognition trainning also accepts jpg, most of the program only works with png not that it's a limitation but it's just easier since some old code only took png into account and it would take time adding jpg everywhere). The default format is PNG because it compresses the image without lossing any of the original information (lossless) unlike jpg which is lossy. This is because artefacts from lossy compression may affect the face recognition trainning.
+This document explains the basic usage of the Face Images Folder of the Facial Recognition System. Each user has their own folder named the User's ID number. Images are usually numbered and in PNG format.(though face recognition training also accepts jpg, most of the program only works with png not that it's a limitation but it's just easier since some old code only took png into account and it would take time adding jpg everywhere). The default format is PNG because it compresses the image without losing any of the original information (lossless) unlike jpg which is lossy. This is because artefacts from lossy compression may affect the face recognition training.
 
 The location of the folder is 'rsc > Face Images' relative to the face recognition systems folder path on the machine.
 
 ## Contents
 
-*   [1.Take Photo](#TakePhoto)
-*   [2.Import Image](#ImportImage)
-*   [3.Delete Image](#DeleteImage)
-*   [4.Delete User](#DeleteUser)
+*   [1. Take Photo](#TakePhoto)
+*   [2. Import Image](#ImportImage)
+*   [3. Delete Image](#DeleteImage)
+*   [4. Delete User](#DeleteUser)
 
 * * *
 
@@ -27,7 +27,7 @@ Input Number of Images to be taken
 
 Note* make sure the current machine has a webcam
 
-Note* you can do this task by hand in the 'Face Images' folder under 'rsc' and just take photos using any camera, number them(optional but preferred) and copy-paste to the relevent User's folder using file explorer.
+Note* you can do this task by hand in the 'Face Images' folder under 'rsc' and just take photos using any camera, number them(optional but preferred) and copy-paste to the relevant User's folder using file explorer.
 
 * * *
 
@@ -43,7 +43,7 @@ Select UserID
 
 Select Images
 
-Note* you can also do this task by hand in the 'Face Images' folder under 'rsc' and just copy and paste the images to the relevant User using file explorer. It is up to you whether to convert them but please note that the face recognition trainner only works with jpg and png files and the majoirty of the program only works with png files.
+Note* you can also do this task by hand in the 'Face Images' folder under 'rsc' and just copy and paste the images to the relevant User using file explorer. It is up to you whether to convert them but please note that the face recognition trainer only works with jpg and png files and the majority of the program only works with png files.
 
 * * *
 
@@ -65,7 +65,7 @@ Note* this can be done by hand in the 'Face Images' folder under 'rsc' using fil
 
 * * *
 
-Allows the Admin to select a User and delete all their Images and their User Folder in Face Images. This is useful incase the Admin would like to update the User's Face Images from scratch by deleting them all and adding new ones. There is also an option to delete all Users that are not in the Postgre database, these could be old Users that have enrolled but have left the company.
+Allows the Admin to select a User and delete all their Images and their User Folder in Face Images. This is useful in case the Admin would like to update the User's Face Images from scratch by deleting them all and adding new ones. There is also an option to delete all Users that are not in the Postgre database, these could be old Users that have enrolled but have left the company.
 
 #### Basic Usage:
 
@@ -73,7 +73,7 @@ Select a User or Select 'All Users not in Database'
 
 Note* This can be done by hand in the 'Face Images' folder under 'rsc' using File explorer and deleting User folders.
 
-Note* the DELETE option in the Manage GUI under Edit>Database only deletes the enrolled User from the PostgresSQL database. Images for that User is dealt with using this option. This is incase the images need to be saved/used later so it's not done automatically.
+Note* the DELETE option in the Manage GUI under Edit>Database only deletes the enrolled User from the PostgresSQL database. Images for that User is dealt with using this option. This is in case the images need to be saved/used later so it's not done automatically.
 
 * * *
 
