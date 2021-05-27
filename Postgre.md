@@ -4,13 +4,13 @@ This document explains the default database setup of the PostgreSQL Server used 
 
 ## Contents
 
-*   [1.Access](#Access)
-*   [2.Building](#Building)
-*   [3.Camera](#Camera)
-*   [4.Department](#Department)
-*   [5.Room](#Room)
-*   [6.User Credentials](#UserCredentials)
-*   [7.User Face](#UserFace)
+*   [1. Access](#Access)
+*   [2. Building](#Building)
+*   [3. Camera](#Camera)
+*   [4. Department](#Department)
+*   [5. Room](#Room)
+*   [6. User Credentials](#UserCredentials)
+*   [7. User Face](#UserFace)
 
 * * *
 
