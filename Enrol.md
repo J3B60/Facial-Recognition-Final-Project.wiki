@@ -32,17 +32,11 @@ Opens the About File corresponding to this GUI.
 * * *
 
 The enrol button first asks the enroller for the First Name and Surname of the Enrolee, then it asks for the enrolee's Employee ID. The enrolee's ID is checked so that it is unique and no one else has been enrolled with the same ID. After which the program takes images of a detected face and runs the face recognition training process on the faces in the system.
-
 * * *
 
-* * *
+<footer>
 
-<footer>[Manage](./Manage.html)  
-[Monitor](./Monitor.html)  
-[Enrol](./Enrol.html)  
-[Security](./Security.html)  
-[PostgreSQL](https://www.postgresql.org/docs/)  
-[pgAdmin 4](https://www.pgadmin.org/docs/pgadmin4/development/index.html)
+[Manage](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Manage) | [Monitor](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Monitor) | [Enrol](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Enrol) | [Security](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Security) | [Face Images](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Face-Images) | [Postgre](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Postgre)
 
 By Milan Lacmanovic - University of Reading
 
