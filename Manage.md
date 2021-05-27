@@ -76,7 +76,7 @@ Note, the program only provides convenience and these tasks can all be done manu
 
 #### <span id="Database">2.1 Database</span>
 
-More information on the Postgre Databases can be found ([here](./Postgre.html)).
+More information on the Postgre Databases can be found ([here](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Postgre)).
 
 #### <span id="INSERT">2.1.1 INSERT</span>
 
@@ -92,7 +92,7 @@ First, opens a dialog that allows the user to select the table to operate on. Th
 
 #### <span id="Images">2.2 Images</span>
 
-More information on Face Images can be found ([here](./FaceImages.html))
+More information on Face Images can be found ([here](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Face-Images))
 
 #### <span id="TakePhotos">2.2.1 Take Photos</span>
 
@@ -170,12 +170,9 @@ Opens the About File corresponding to this GUI.
 
 * * *
 
-<footer>[Manage](./Manage.html)  
-[Monitor](./Monitor.html)  
-[Enrol](./Enrol.html)  
-[Security](./Security.html)  
-[PostgreSQL](https://www.postgresql.org/docs/)  
-[pgAdmin 4](https://www.pgadmin.org/docs/pgadmin4/development/index.html)
+<footer>
+
+[Manage](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Manage) | [Monitor](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Monitor) | [Enrol](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Enrol) | [Security](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Security) | [Face Images](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Face-Images) | [Postgre](https://github.com/J3B60/Facial-Recognition-Final-Project/wiki/Postgre)
 
 By Milan Lacmanovic - University of Reading
 
